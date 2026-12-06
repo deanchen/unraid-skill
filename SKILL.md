@@ -24,6 +24,18 @@ from freshly verified operating state.
   it for the owner's recorded settings, evidence and rollback locations; refresh
   facts before treating that record as current.
 
+## SSH for administration and scheduled jobs
+
+Use the installation's documented administrator SSH alias for authorized
+manual host work such as shell inspection, Docker maintenance, and deployments.
+Keep strict host-key verification enabled.
+
+Scheduled jobs keep their configured SSH aliases, keys, forced commands, and
+forwarding limits. A successful login followed by exit 126 can mean a
+forced-command key rejected the requested command. Check the key's documented
+scope and use the administrator alias for authorized manual work. Preserve the
+scheduled job's restricted identity and configuration.
+
 ## Operating approach
 
 Prefer the trusted canonical HTTPS GraphQL endpoint for operations the installed
